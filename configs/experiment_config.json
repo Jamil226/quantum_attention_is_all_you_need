@@ -1,0 +1,62 @@
+{
+  "global_seed": 20261211,
+  "tolerances": {
+    "hermitian": 1e-10,
+    "psd": 1e-10,
+    "trace": 1e-10,
+    "prob_zero": 1e-15,
+    "isometry": 1e-10
+  },
+  "exp01_state_modulus": {
+    "alphas": [0.1, 0.01, 0.001, 0.0001],
+    "dimensions": [3, 8, 16],
+    "num_delta_points": 25,
+    "delta_min": 1e-6,
+    "delta_max": 2.0,
+    "mpmath_dps": 50
+  },
+  "exp02_effect_stability": {
+    "alphas": [0.01, 0.001],
+    "num_delta_points": 18,
+    "delta_min": 1e-7,
+    "delta_max": 0.2,
+    "random_trials_per_point": 8,
+    "seed": 1002
+  },
+  "exp03_sparse_retrieval": {
+    "context_lengths": [16, 32, 64, 128, 256, 512, 1024, 2048, 4096],
+    "fixed_k_values": [1, 2, 4, 8, 16],
+    "sparsity_ratios": [0.01, 0.05, 0.1, 0.25, 0.5, 0.9]
+  },
+  "exp04_support_leakage": {
+    "context_lengths": [16, 32, 64, 128, 256, 512, 1024, 2048, 4096],
+    "fixed_k": 4,
+    "delta_E_values": [0.001, 0.01, 0.05],
+    "ratio_N": 1024,
+    "ratio_grid": [0.02, 0.05, 0.1, 0.2, 0.4, 0.6, 0.8, 0.9, 0.95, 0.98]
+  },
+  "exp05_context_extension": {
+    "base_N": 4,
+    "target_Ns": [5, 6, 8, 12, 16],
+    "d_s": 2,
+    "seed": 1005
+  },
+  "exp06_quantum_noise": {
+    "Ns": [4, 8, 16],
+    "m": 1,
+    "k": 1,
+    "gammas": [0.001, 0.005, 0.01, 0.025, 0.05, 0.1],
+    "seed": 1006
+  },
+  "exp07_coherent_expressivity": {
+    "num_phases": 65,
+    "dims_grid": [[2, 2], [2, 4], [4, 2], [4, 4]],
+    "seed": 1007
+  },
+  "exp08_positional_limits": {
+    "dims": [16, 64],
+    "max_delta": 1200,
+    "welch_d": 16,
+    "welch_Ns": [16, 24, 32, 48, 64, 96, 128]
+  }
+}

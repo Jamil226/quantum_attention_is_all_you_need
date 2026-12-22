@@ -1,0 +1,14 @@
+{
+  "experiment": "exp04_support_leakage",
+  "max_leakage_formula_diff": 0.0,
+  "support_preserving_N_spread_dE_0.01": 0.0,
+  "general_leak_N4096_dE_0.01": 1.941569310237946,
+  "general_leak_ratio_0.98": 0.03989243544095524,
+  "raw_csv_N": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp04_support_leakage_vs_N.csv",
+  "raw_csv_ratio": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp04_support_leakage_ratio.csv",
+  "figures": {
+    "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig04_support_preserving_vs_leaking.pdf",
+    "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig04_support_preserving_vs_leaking.png"
+  },
+  "elapsed_sec": 0.8849448749970179
+}

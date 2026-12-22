@@ -1,0 +1,5 @@
+M,d_S,diag_osr,diag_ceiling,coh_osr,coh_ceiling,strict_separation
+2,2,2,2,4,4,True
+2,4,2,2,4,4,True
+4,2,4,4,4,4,False
+4,4,4,4,16,16,True

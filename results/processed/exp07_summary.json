@@ -1,0 +1,52 @@
+{
+  "experiment": "exp07_coherent_expressivity",
+  "max_coh_phase_shift_dist": 1.9999999999999991,
+  "max_diag_phase_shift_dist": 6.661338147750939e-16,
+  "min_coh_purity": 0.9999999999999989,
+  "ce6_collinear_escape": 4.440892098500626e-16,
+  "osr_records": [
+    {
+      "M": 2,
+      "d_S": 2,
+      "diag_osr": 2,
+      "diag_ceiling": 2,
+      "coh_osr": 4,
+      "coh_ceiling": 4,
+      "strict_separation": true
+    },
+    {
+      "M": 2,
+      "d_S": 4,
+      "diag_osr": 2,
+      "diag_ceiling": 2,
+      "coh_osr": 4,
+      "coh_ceiling": 4,
+      "strict_separation": true
+    },
+    {
+      "M": 4,
+      "d_S": 2,
+      "diag_osr": 4,
+      "diag_ceiling": 4,
+      "coh_osr": 4,
+      "coh_ceiling": 4,
+      "strict_separation": false
+    },
+    {
+      "M": 4,
+      "d_S": 4,
+      "diag_osr": 4,
+      "diag_ceiling": 4,
+      "coh_osr": 16,
+      "coh_ceiling": 16,
+      "strict_separation": true
+    }
+  ],
+  "raw_csv_phase": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp07_phase_sensitivity.csv",
+  "raw_csv_osr": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp07_operator_schmidt_rank.csv",
+  "figures": {
+    "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig07_coherent_expressivity.pdf",
+    "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig07_coherent_expressivity.png"
+  },
+  "elapsed_sec": 0.6923337080079364
+}

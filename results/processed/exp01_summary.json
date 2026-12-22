@@ -1,0 +1,14 @@
+{
+  "experiment": "exp01_state_modulus",
+  "max_abs_deviation": 2.220446049250313e-16,
+  "max_rel_deviation": 7.826584432629735e-12,
+  "max_rank1_deviation": 1.1102230246251565e-16,
+  "mpmath_alpha_1e-10_err": 0.0,
+  "saturation_points": 120,
+  "raw_csv": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp01_state_modulus.csv",
+  "figures": {
+    "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig01_exact_state_modulus.pdf",
+    "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig01_exact_state_modulus.png"
+  },
+  "elapsed_sec": 1.396556249994319
+}

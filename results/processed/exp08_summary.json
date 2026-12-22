@@ -1,0 +1,14 @@
+{
+  "experiment": "exp08_positional_limits",
+  "max_S16_recurrence_delta_ge_100": 0.7185186296204189,
+  "max_S64_recurrence_delta_ge_100": 0.5788118489895413,
+  "welch_max_violation": -0.7008733156189995,
+  "max_qft_mu": 1.134403832134865e-14,
+  "raw_csv_sd": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp08_diophantine_recurrence.csv",
+  "raw_csv_welch": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp08_welch_comparison.csv",
+  "figures": {
+    "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig08_positional_limits.pdf",
+    "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig08_positional_limits.png"
+  },
+  "elapsed_sec": 0.5879093749972526
+}

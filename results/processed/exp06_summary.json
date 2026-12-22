@@ -1,0 +1,15 @@
+{
+  "experiment": "exp06_quantum_noise",
+  "max_cor1_bound_violation": -0.005999999999999961,
+  "max_actual_dr_bound_violation": -0.005487731990283858,
+  "N16_gamma0.01_phase_obs_vs_bound": {
+    "observed": 0.02780873027664793,
+    "cor1_bound": 1.6000000000000005
+  },
+  "raw_csv": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp06_quantum_noise.csv",
+  "figures": {
+    "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig06_quantum_noise_robustness.pdf",
+    "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig06_quantum_noise_robustness.png"
+  },
+  "elapsed_sec": 0.9698159580002539
+}

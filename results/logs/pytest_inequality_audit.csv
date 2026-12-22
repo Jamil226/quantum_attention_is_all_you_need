@@ -1,0 +1,18 @@
+test_name,lhs,rhs,violation,tolerance,status
+thm5_9_3_halmos_max_dev,8.881784197e-16,1e-11,-9.999112e-12,1.000e-12,PASS
+thm5_9_3_mpmath_cont_jump,1.16208991913e-20,1e-18,-9.883791e-19,1.000e-20,PASS
+thm5_9_2_sym_c4_dev,2.08617845221e-14,1e-11,-9.979138e-12,1.000e-12,PASS
+thm5_8_2_joint_proj_max_viol,-0.102862033742,1e-11,-1.028620e-01,1.000e-12,PASS
+prop4_6_value_recovery_err,9.99200722163e-16,1e-12,-9.990008e-13,1.000e-13,PASS
+Lemma 2 (Normalization),1.46057047273,1.46240030142,-1.829829e-03,1.000e-11,PASS
+Lemma 3 (Measurement prob.),0.8499636229,1,-1.500364e-01,1.000e-11,PASS
+Thm 1(1) General,1.64069939212,2,-3.593006e-01,1.000e-11,PASS
+Thm 1(2) Projective joint,1.55127437248,2,-4.487256e-01,1.000e-11,PASS
+Thm 1(2) Projective fixed-rho (const 2),0.0099931771849,0.0231756274162,-1.318245e-02,1.000e-11,PASS
+Thm 1(3) Floored,1.51595484144,2,-4.840452e-01,1.000e-11,PASS
+Thm 1(4) Matching kernel,1.5100658007,2,-4.899342e-01,1.000e-11,PASS
+Thm 1(5) Block-diag TV,0.659738723578,1,-3.402613e-01,1.000e-11,PASS
+Thm (Modulus State exact),2,2,0.000000e+00,1.000e-12,PASS
+Cor 1 (depolarizing),0.111391715213,0.281856979484,-1.704653e-01,1.000e-11,PASS
+Cor 1 (phase_damping),0.063641250842,0.362387545051,-2.987463e-01,1.000e-11,PASS
+Cor 1 (amplitude_damping),0.0195378951364,0.384084023588,-3.645461e-01,1.000e-11,PASS

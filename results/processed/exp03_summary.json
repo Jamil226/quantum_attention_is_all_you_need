@@ -1,0 +1,13 @@
+{
+  "experiment": "exp03_sparse_retrieval",
+  "max_ceiling_violation_a_minus_kN": 0.0,
+  "max_equality_deviation_E_eq_PS": 0.0,
+  "N4096_k1_expected_trials": 4096.0,
+  "N4096_k1_analytical_T_amp": 50.26548245743669,
+  "raw_csv": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp03_sparse_retrieval.csv",
+  "figures": {
+    "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig03_sparse_retrieval_complexity.pdf",
+    "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig03_sparse_retrieval_complexity.png"
+  },
+  "elapsed_sec": 0.8825135000079172
+}

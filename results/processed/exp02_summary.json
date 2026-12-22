@@ -1,0 +1,28 @@
+{
+  "experiment": "exp02_effect_stability",
+  "fitted_asymptotic_slopes": {
+    "alpha_0.01": {
+      "general_slope": 0.49901082844589223,
+      "projective_slope": 0.9999998274674459,
+      "halmos_projective_slope": 0.9999999564310611,
+      "blockdiag_tv_slope": 0.9980216568917845
+    },
+    "alpha_0.001": {
+      "general_slope": 0.4974046212353639,
+      "projective_slope": 0.9999999137435898,
+      "halmos_projective_slope": 0.9999999784142928,
+      "blockdiag_tv_slope": 0.9948092424707276
+    }
+  },
+  "max_general_upper_violation": -1.1000926819427354e-05,
+  "max_sym_cosine_upper_violation": -1.0001626609416198e-05,
+  "max_projective_upper_violation": -3.163068656689922e-09,
+  "max_halmos_exact_deviation": 6.661338147750939e-16,
+  "max_tv_upper_violation": -9.999001099790462e-08,
+  "raw_csv": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp02_effect_stability.csv",
+  "figures": {
+    "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig02_effect_stability_regimes.pdf",
+    "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig02_effect_stability_regimes.png"
+  },
+  "elapsed_sec": 1.0004891660064459
+}

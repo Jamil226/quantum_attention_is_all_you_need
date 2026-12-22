@@ -1,0 +1,13 @@
+{
+  "experiment": "exp05_context_extension",
+  "max_static_consistent_err": 4.320160027142789e-15,
+  "max_dynamic_formula_diff": 1.1102230246251565e-15,
+  "max_causal_err": 4.805417708435091e-15,
+  "ce4_exact_sqrt2_err": 1.4142135623730945,
+  "raw_csv": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp05_context_extension.csv",
+  "figures": {
+    "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig05_context_extension_consistency.pdf",
+    "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig05_context_extension_consistency.png"
+  },
+  "elapsed_sec": 0.3614087079913588
+}

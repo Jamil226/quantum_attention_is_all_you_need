@@ -1,0 +1,180 @@
+{
+  "environment": {
+    "python_version": "3.13.5",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "numpy": "2.2.6",
+    "scipy": "1.16.1",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.5",
+    "pandas": "2.3.1",
+    "total_elapsed_sec": 7.083004416999756,
+    "global_seed": 20261211
+  },
+  "summaries": {
+    "exp01": {
+      "experiment": "exp01_state_modulus",
+      "max_abs_deviation": 2.220446049250313e-16,
+      "max_rel_deviation": 7.826584432629735e-12,
+      "max_rank1_deviation": 1.1102230246251565e-16,
+      "mpmath_alpha_1e-10_err": 0.0,
+      "saturation_points": 120,
+      "raw_csv": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp01_state_modulus.csv",
+      "figures": {
+        "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig01_exact_state_modulus.pdf",
+        "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig01_exact_state_modulus.png"
+      },
+      "elapsed_sec": 1.396556249994319
+    },
+    "exp02": {
+      "experiment": "exp02_effect_stability",
+      "fitted_asymptotic_slopes": {
+        "alpha_0.01": {
+          "general_slope": 0.49901082844589223,
+          "projective_slope": 0.9999998274674459,
+          "halmos_projective_slope": 0.9999999564310611,
+          "blockdiag_tv_slope": 0.9980216568917845
+        },
+        "alpha_0.001": {
+          "general_slope": 0.4974046212353639,
+          "projective_slope": 0.9999999137435898,
+          "halmos_projective_slope": 0.9999999784142928,
+          "blockdiag_tv_slope": 0.9948092424707276
+        }
+      },
+      "max_general_upper_violation": -1.1000926819427354e-05,
+      "max_sym_cosine_upper_violation": -1.0001626609416198e-05,
+      "max_projective_upper_violation": -3.163068656689922e-09,
+      "max_halmos_exact_deviation": 6.661338147750939e-16,
+      "max_tv_upper_violation": -9.999001099790462e-08,
+      "raw_csv": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp02_effect_stability.csv",
+      "figures": {
+        "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig02_effect_stability_regimes.pdf",
+        "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig02_effect_stability_regimes.png"
+      },
+      "elapsed_sec": 1.0004891660064459
+    },
+    "exp03": {
+      "experiment": "exp03_sparse_retrieval",
+      "max_ceiling_violation_a_minus_kN": 0.0,
+      "max_equality_deviation_E_eq_PS": 0.0,
+      "N4096_k1_expected_trials": 4096.0,
+      "N4096_k1_analytical_T_amp": 50.26548245743669,
+      "raw_csv": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp03_sparse_retrieval.csv",
+      "figures": {
+        "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig03_sparse_retrieval_complexity.pdf",
+        "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig03_sparse_retrieval_complexity.png"
+      },
+      "elapsed_sec": 0.8825135000079172
+    },
+    "exp04": {
+      "experiment": "exp04_support_leakage",
+      "max_leakage_formula_diff": 0.0,
+      "support_preserving_N_spread_dE_0.01": 0.0,
+      "general_leak_N4096_dE_0.01": 1.941569310237946,
+      "general_leak_ratio_0.98": 0.03989243544095524,
+      "raw_csv_N": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp04_support_leakage_vs_N.csv",
+      "raw_csv_ratio": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp04_support_leakage_ratio.csv",
+      "figures": {
+        "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig04_support_preserving_vs_leaking.pdf",
+        "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig04_support_preserving_vs_leaking.png"
+      },
+      "elapsed_sec": 0.8849448749970179
+    },
+    "exp05": {
+      "experiment": "exp05_context_extension",
+      "max_static_consistent_err": 4.320160027142789e-15,
+      "max_dynamic_formula_diff": 1.1102230246251565e-15,
+      "max_causal_err": 4.805417708435091e-15,
+      "ce4_exact_sqrt2_err": 1.4142135623730945,
+      "raw_csv": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp05_context_extension.csv",
+      "figures": {
+        "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig05_context_extension_consistency.pdf",
+        "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig05_context_extension_consistency.png"
+      },
+      "elapsed_sec": 0.3614087079913588
+    },
+    "exp06": {
+      "experiment": "exp06_quantum_noise",
+      "max_cor1_bound_violation": -0.005999999999999961,
+      "max_actual_dr_bound_violation": -0.005487731990283858,
+      "N16_gamma0.01_phase_obs_vs_bound": {
+        "observed": 0.02780873027664793,
+        "cor1_bound": 1.6000000000000005
+      },
+      "raw_csv": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp06_quantum_noise.csv",
+      "figures": {
+        "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig06_quantum_noise_robustness.pdf",
+        "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig06_quantum_noise_robustness.png"
+      },
+      "elapsed_sec": 0.9698159580002539
+    },
+    "exp07": {
+      "experiment": "exp07_coherent_expressivity",
+      "max_coh_phase_shift_dist": 1.9999999999999991,
+      "max_diag_phase_shift_dist": 6.661338147750939e-16,
+      "min_coh_purity": 0.9999999999999989,
+      "ce6_collinear_escape": 4.440892098500626e-16,
+      "osr_records": [
+        {
+          "M": 2,
+          "d_S": 2,
+          "diag_osr": 2,
+          "diag_ceiling": 2,
+          "coh_osr": 4,
+          "coh_ceiling": 4,
+          "strict_separation": true
+        },
+        {
+          "M": 2,
+          "d_S": 4,
+          "diag_osr": 2,
+          "diag_ceiling": 2,
+          "coh_osr": 4,
+          "coh_ceiling": 4,
+          "strict_separation": true
+        },
+        {
+          "M": 4,
+          "d_S": 2,
+          "diag_osr": 4,
+          "diag_ceiling": 4,
+          "coh_osr": 4,
+          "coh_ceiling": 4,
+          "strict_separation": false
+        },
+        {
+          "M": 4,
+          "d_S": 4,
+          "diag_osr": 4,
+          "diag_ceiling": 4,
+          "coh_osr": 16,
+          "coh_ceiling": 16,
+          "strict_separation": true
+        }
+      ],
+      "raw_csv_phase": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp07_phase_sensitivity.csv",
+      "raw_csv_osr": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp07_operator_schmidt_rank.csv",
+      "figures": {
+        "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig07_coherent_expressivity.pdf",
+        "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig07_coherent_expressivity.png"
+      },
+      "elapsed_sec": 0.6923337080079364
+    },
+    "exp08": {
+      "experiment": "exp08_positional_limits",
+      "max_S16_recurrence_delta_ge_100": 0.7185186296204189,
+      "max_S64_recurrence_delta_ge_100": 0.5788118489895413,
+      "welch_max_violation": -0.7008733156189995,
+      "max_qft_mu": 1.134403832134865e-14,
+      "raw_csv_sd": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp08_diophantine_recurrence.csv",
+      "raw_csv_welch": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/results/raw/exp08_welch_comparison.csv",
+      "figures": {
+        "pdf": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/pdf/fig08_positional_limits.pdf",
+        "png_600dpi": "/Users/jamil.226/Desktop/Jamil/Research/Quantum-Attention/reproducible_code/figures/png_600dpi/fig08_positional_limits.png"
+      },
+      "elapsed_sec": 0.5879093749972526
+    }
+  }
+}
