@@ -1,6 +1,3 @@
-# Reproducible Verification Suite (`reproducible_code/`)
-
-Self-contained CPU-only Python verification suite for the mathematical theorems, continuity moduli, sharpness witnesses, counterexamples, and classical softmax bridge accompanying the manuscript *Sharp Continuity Moduli and Sparse Retrieval Stability for Quantum Attention* (submitted to *Turkish Journal of Mathematics*).
 
 ## Environment Requirements
 
